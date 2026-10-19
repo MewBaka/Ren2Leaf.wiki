@@ -21,7 +21,7 @@ Ren2Leaf 是将 Ren'Py 作品迁移至 [NarraLeaf Studio](https://www.narraleaf.
 | [[说话人]]（步骤三） | 逐项确认 `Character` 变量的角色身份与分组 |
 | [[流程与章节]]（步骤四） | 指定章节分组与场景拆分方式 |
 | [[导出补充包]]（步骤五） | 生成补充包文件夹 |
-| [[交付给-Agent]] | 安装 Skills，将源码与补充包交给 Agent |
+| [交付给 Agent](交付给-Agent) | 安装 Skills，将源码与补充包交给 Agent |
 | [[故障排查]] | 启动、扫描、运行、导出各环节的常见问题 |
 
 ## 术语
