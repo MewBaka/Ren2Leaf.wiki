@@ -12,8 +12,6 @@ npx skills add NarraLeaf/Skills -g
 
 该命令由已安装的 Node.js 提供，无需额外配置。补充包开头亦已注明需先更新 Skills。
 
-> **［截图｜`images/skills-install.png`］** 终端中安装 NarraLeaf Skills 的输出。
-
 ## 二、提供 Ren'Py 移植 Skill
 
 Ren'Py 移植 Skill 随本工具发布，位于仓库的 `skills/narraleaf-port-renpy/` 目录，请一并提供给 Agent。该 Skill 建立在 `narraleaf-make-game` 之上：
